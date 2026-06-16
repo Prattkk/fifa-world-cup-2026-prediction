@@ -1,0 +1,33 @@
+match_id,home_team,away_team,home_team_resolved,away_team_resolved,predicted_home_score,predicted_away_score,predicted_corners_home,predicted_corners_away,predicted_yellow_home,predicted_yellow_away,predicted_red_home,predicted_red_away,expected_home_goals,expected_away_goals,p_home_win,p_away_win,predicted_winner,predicted_winner_resolved,went_to_penalties,multiplier
+73,South Korea,Switzerland,South Korea,Switzerland,0,1,6,6,2,2,0,0,0.828,1.851,0.149,0.6019,Switzerland,Switzerland,False,1
+74,Brazil,Japan,Brazil,Japan,1,0,8,4,1,1,0,0,1.034,0.705,0.4094,0.2283,Brazil,Brazil,False,1
+75,Germany,Paraguay,Germany,Paraguay,2,0,7,4,1,2,0,0,2.983,0.844,0.7946,0.0682,Germany,Germany,False,1
+76,Netherlands,Morocco,Netherlands,Morocco,1,0,4,2,2,2,0,0,1.228,0.734,0.463,0.2052,Netherlands,Netherlands,False,1
+77,Ecuador,Norway,Ecuador,Norway,1,0,4,4,1,2,0,0,1.106,0.939,0.3743,0.2878,Ecuador,Ecuador,False,1
+78,France,Iran,France,Iran,2,0,4,2,1,2,0,0,2.261,0.364,0.8008,0.0381,France,France,False,1
+79,Mexico,Côte d'Ivoire,Mexico,Côte d'Ivoire,1,0,5,4,2,2,0,0,1.386,0.481,0.5826,0.1145,Mexico,Mexico,False,1
+80,England,Senegal,England,Senegal,1,0,5,4,1,2,0,0,1.614,0.693,0.5812,0.1437,England,England,False,1
+81,Belgium,Jordan,Belgium,Jordan,1,0,5,4,2,2,0,0,1.31,0.54,0.5428,0.1385,Belgium,Belgium,False,1
+82,Australia,Tunisia,Australia,Tunisia,1,0,3,5,2,2,0,0,1.163,0.665,0.4619,0.1945,Australia,Australia,False,1
+83,Colombia,Croatia,Colombia,Croatia,1,0,3,5,2,2,0,0,1.393,0.79,0.4958,0.1966,Colombia,Colombia,False,1
+84,Spain,Austria,Spain,Austria,2,0,6,4,0,2,0,0,2.083,0.465,0.745,0.0607,Spain,Spain,False,1
+85,Canada,Scotland,Canada,Scotland,1,0,4,4,3,2,0,0,1.336,0.871,0.459,0.2272,Canada,Canada,False,1
+86,USA,Egypt,United States,Egypt,1,1,6,2,1,1,0,0,0.88,0.956,0.2999,0.3406,USA,United States,True,1
+87,Argentina,Uruguay,Argentina,Uruguay,1,0,6,3,3,1,0,0,1.482,0.424,0.626,0.0917,Argentina,Argentina,False,1
+88,Portugal,Ghana,Portugal,Ghana,2,0,6,4,1,3,0,0,2.053,0.455,0.7424,0.0606,Portugal,Portugal,False,1
+89,Switzerland,Germany,Switzerland,Germany,1,1,6,7,2,1,0,0,1.034,1.456,0.2522,0.4519,Germany,Germany,True,2
+90,Brazil,Ecuador,Brazil,Ecuador,1,0,8,4,1,1,0,0,1.115,0.771,0.4184,0.2347,Brazil,Brazil,False,2
+91,Netherlands,France,Netherlands,France,0,1,4,4,2,1,0,0,0.714,1.242,0.1972,0.4727,France,France,False,2
+92,Mexico,England,Mexico,England,0,1,5,5,2,1,0,0,0.472,1.062,0.1486,0.4852,England,England,False,2
+93,Colombia,Spain,Colombia,Spain,0,1,3,6,2,0,0,0,0.556,1.335,0.1403,0.545,Spain,Spain,False,2
+94,Belgium,Australia,Belgium,Australia,1,0,5,3,2,2,0,0,0.966,0.823,0.3575,0.2792,Belgium,Belgium,False,2
+95,USA,Portugal,United States,Portugal,0,1,5,6,1,1,0,0,0.342,1.548,0.0679,0.669,Portugal,Portugal,False,2
+96,Canada,Argentina,Canada,Argentina,0,1,4,6,3,3,0,0,0.351,1.81,0.055,0.7252,Argentina,Argentina,False,2
+97,Germany,Brazil,Germany,Brazil,1,1,7,8,1,1,0,0,0.959,1.036,0.308,0.3482,Brazil,Brazil,True,4
+98,Spain,Belgium,Spain,Belgium,1,0,6,5,0,2,0,0,1.593,0.265,0.7047,0.049,Spain,Spain,False,4
+99,France,England,France,England,1,0,4,5,1,1,0,0,1.056,0.776,0.3982,0.2469,France,France,False,4
+100,Portugal,Argentina,Portugal,Argentina,0,1,6,6,1,3,0,0,0.603,1.274,0.1607,0.5136,Argentina,Argentina,False,4
+101,Brazil,Spain,Brazil,Spain,0,1,8,6,1,0,0,0,0.516,1.363,0.1263,0.5652,Spain,Spain,False,8
+102,France,Argentina,France,Argentina,0,1,4,6,1,3,0,0,0.747,1.007,0.2468,0.3895,Argentina,Argentina,False,8
+103,Brazil,France,Brazil,France,0,1,8,4,1,1,0,0,0.654,1.013,0.2153,0.416,France,France,False,8
+104,Spain,Argentina,Spain,Argentina,1,0,6,6,0,3,0,0,1.075,0.839,0.3886,0.2631,Spain,Spain,False,16

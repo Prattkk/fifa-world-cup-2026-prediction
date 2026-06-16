@@ -1,0 +1,43 @@
+elo_rank,country_code,elo_rating,team_name
+1,ES,2165,Spain
+2,AR,2113,Argentina
+3,FR,2081,France
+4,EN,2020,England
+5,BR,1984,Brazil
+5,PT,1984,Portugal
+7,CO,1975,Colombia
+8,NL,1961,Netherlands
+9,EC,1933,Ecuador
+10,HR,1930,Croatia
+11,DE,1923,Germany
+12,NO,1912,Norway
+13,JP,1904,Japan
+15,UY,1892,Uruguay
+16,CH,1889,Switzerland
+17,SN,1878,Senegal
+19,BE,1867,Belgium
+20,MX,1858,Mexico
+22,PY,1833,Paraguay
+23,AT,1827,Austria
+24,MA,1821,Morocco
+25,CA,1784,Canada
+26,AU,1783,Australia
+29,SQ,1767,Scotland
+31,IR,1760,Iran
+32,KR,1752,South Korea
+35,DZ,1743,Algeria
+36,PA,1737,Panama
+38,UZ,1727,Uzbekistan
+41,US,1721,United States
+50,JO,1690,Jordan
+51,EG,1689,Egypt
+52,CI,1676,Côte d'Ivoire
+58,TN,1636,Tunisia
+68,NZ,1585,New Zealand
+71,SA,1568,Saudi Arabia
+72,CV,1549,Cabo Verde
+77,HT,1532,Haiti
+79,ZA,1524,South Africa
+82,GH,1505,Ghana
+90,CW,1436,Curaçao
+95,QA,1425,Qatar

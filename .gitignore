@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.log
+
+# API keys / secrets
+**/odds_api_key*
+secrets.*

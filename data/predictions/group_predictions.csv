@@ -1,0 +1,73 @@
+match_id,group,home_team,away_team,predicted_home_score,predicted_away_score,predicted_corners_home,predicted_corners_away,predicted_yellow_home,predicted_yellow_away,predicted_red_home,predicted_red_away,expected_home_goals,expected_away_goals,p_home_win,p_draw,p_away_win,predicted_winner
+1,A,Mexico,South Africa,2,0,5,4,2,2,0,0,1.622,0.269,0.7099,0.2415,0.0486,Mexico
+2,A,South Korea,UEFA Playoff D,1,1,6,4,2,2,0,0,0.968,1.173,0.2837,0.3287,0.3876,UEFA Playoff D
+3,B,Canada,UEFA Playoff A,1,1,4,4,3,2,0,0,1.014,1.035,0.3249,0.3392,0.3359,UEFA Playoff A
+4,D,USA,Paraguay,1,1,5,5,1,2,0,0,0.858,1.359,0.2201,0.3112,0.4686,Paraguay
+5,D,Australia,UEFA Playoff C,1,1,3,4,2,2,0,0,1.147,0.978,0.3778,0.3308,0.2914,Australia
+6,B,Qatar,Switzerland,0,2,3,6,2,2,0,0,0.265,2.173,0.028,0.1584,0.8136,Switzerland
+7,C,Brazil,Morocco,1,1,8,2,1,2,0,0,1.139,0.542,0.4895,0.3499,0.1606,Brazil
+8,C,Haiti,Scotland,1,1,4,5,2,2,0,0,0.572,1.456,0.1311,0.2948,0.5741,Scotland
+9,E,Germany,Curaçao,2,0,8,4,1,2,0,0,1.971,0.211,0.7967,0.1772,0.0262,Germany
+10,F,Netherlands,Japan,1,1,4,4,2,1,0,0,1.127,0.93,0.3828,0.3361,0.2811,Netherlands
+11,E,Côte d'Ivoire,Ecuador,0,2,4,4,2,1,0,0,0.461,1.584,0.0921,0.2671,0.6407,Ecuador
+12,F,UEFA Playoff B,Tunisia,1,1,5,5,2,2,0,0,1.253,0.612,0.5045,0.3293,0.1662,UEFA Playoff B
+13,H,Spain,Cabo Verde,2,0,6,4,0,2,0,0,2.029,0.118,0.8335,0.1537,0.0127,Spain
+14,G,Belgium,Egypt,1,1,5,2,2,1,0,0,1.074,0.547,0.4668,0.3622,0.171,Belgium
+15,H,Saudi Arabia,Uruguay,1,2,3,3,2,1,0,0,0.537,1.594,0.1089,0.2706,0.6205,Uruguay
+16,G,Iran,New Zealand,1,1,2,4,2,2,0,0,1.402,0.829,0.4883,0.306,0.2057,Iran
+17,J,Austria,Jordan,1,1,5,4,2,2,0,0,1.442,0.693,0.5359,0.3001,0.164,Austria
+18,I,France,Senegal,2,1,4,4,1,2,0,0,1.598,0.511,0.6292,0.2684,0.1025,France
+19,I,FIFA Playoff 2,Norway,0,2,4,5,2,2,0,0,0.498,1.504,0.1078,0.2831,0.6091,Norway
+20,J,Argentina,Algeria,2,0,6,4,3,2,0,0,1.801,0.241,0.7567,0.2073,0.036,Argentina
+21,K,Portugal,FIFA Playoff 1,2,0,6,4,1,2,0,0,1.699,0.303,0.7162,0.2322,0.0515,Portugal
+22,L,England,Croatia,1,1,5,5,1,2,0,0,1.485,0.859,0.5031,0.2952,0.2017,England
+23,L,Ghana,Panama,2,2,4,2,3,3,0,0,2.145,1.584,0.4961,0.2288,0.2752,Ghana
+24,K,Uzbekistan,Colombia,0,2,4,3,2,2,0,0,0.396,1.588,0.0773,0.2611,0.6616,Colombia
+25,A,UEFA Playoff D,South Africa,2,0,5,4,2,2,0,0,1.646,0.356,0.6879,0.2471,0.065,UEFA Playoff D
+26,B,Switzerland,UEFA Playoff A,1,1,6,4,2,2,0,0,1.303,0.786,0.4713,0.32,0.2087,Switzerland
+27,B,Canada,Qatar,2,0,4,3,3,2,0,0,1.856,0.377,0.7265,0.2161,0.0575,Canada
+28,A,Mexico,South Korea,1,1,5,6,2,2,0,0,1.073,0.626,0.4439,0.3598,0.1963,Mexico
+29,D,UEFA Playoff C,Paraguay,1,1,4,5,2,2,0,0,1.038,1.235,0.2921,0.3182,0.3897,Paraguay
+30,D,USA,Australia,1,1,5,3,1,2,0,0,0.742,1.367,0.1871,0.3115,0.5015,Australia
+31,C,Scotland,Morocco,1,1,4,3,2,2,0,0,0.687,1.294,0.1819,0.3225,0.4956,Morocco
+32,C,Brazil,Haiti,2,0,8,4,1,2,0,0,1.75,0.193,0.7619,0.2085,0.0295,Brazil
+33,F,Tunisia,Japan,0,1,5,5,2,1,0,0,0.375,1.247,0.0991,0.3253,0.5756,Japan
+34,F,Netherlands,UEFA Playoff B,2,1,4,4,2,2,0,0,1.509,0.576,0.5872,0.2864,0.1264,Netherlands
+35,E,Germany,Côte d'Ivoire,2,0,7,4,1,2,0,0,1.74,0.442,0.6829,0.2404,0.0768,Germany
+36,E,Ecuador,Curaçao,2,0,4,4,1,2,0,0,1.805,0.24,0.7581,0.2063,0.0356,Ecuador
+37,H,Spain,Saudi Arabia,2,0,6,3,0,2,0,0,2.488,0.264,0.8553,0.1241,0.0206,Spain
+38,G,Belgium,Iran,1,1,5,2,2,2,0,0,1.219,0.669,0.4781,0.3344,0.1875,Belgium
+39,H,Uruguay,Cabo Verde,2,0,3,4,1,2,0,0,1.642,0.322,0.6976,0.2442,0.0582,Uruguay
+40,G,New Zealand,Egypt,1,1,4,2,2,1,0,0,0.761,1.243,0.2107,0.329,0.4604,Egypt
+41,J,Argentina,Austria,2,0,6,4,3,2,0,0,1.784,0.473,0.6837,0.2364,0.08,Argentina
+42,I,France,FIFA Playoff 2,2,0,4,4,1,2,0,0,1.702,0.263,0.7297,0.2266,0.0437,France
+43,I,Norway,Senegal,1,1,4,4,2,2,0,0,1.134,0.95,0.3802,0.334,0.2858,Norway
+44,J,Jordan,Algeria,1,1,4,5,2,2,0,0,0.85,1.153,0.2521,0.3377,0.4101,Algeria
+45,K,Portugal,Uzbekistan,2,0,6,4,1,2,0,0,1.591,0.411,0.6575,0.262,0.0805,Portugal
+46,L,England,Ghana,2,0,6,4,1,3,0,0,2.135,0.479,0.7506,0.1891,0.0602,England
+47,L,Panama,Croatia,1,3,2,5,3,2,0,0,0.764,2.755,0.0695,0.1502,0.7804,Croatia
+48,K,Colombia,FIFA Playoff 1,2,0,3,4,2,2,0,0,1.7,0.284,0.7226,0.2296,0.0478,Colombia
+49,B,Switzerland,Canada,1,1,6,4,2,3,0,0,1.491,0.841,0.5094,0.2944,0.1962,Switzerland
+50,B,UEFA Playoff A,Qatar,2,0,5,3,2,2,0,0,1.763,0.256,0.7446,0.2155,0.04,UEFA Playoff A
+51,C,Scotland,Brazil,0,2,4,8,2,1,0,0,0.411,1.584,0.0809,0.263,0.6561,Brazil
+52,C,Morocco,Haiti,2,0,3,4,2,2,0,0,1.584,0.364,0.6707,0.2588,0.0705,Morocco
+53,A,UEFA Playoff D,Mexico,1,1,4,5,2,2,0,0,0.71,1.13,0.2136,0.3473,0.439,Mexico
+54,A,South Africa,South Korea,1,2,4,6,2,2,0,0,0.597,1.544,0.128,0.2817,0.5903,South Korea
+55,E,Curaçao,Côte d'Ivoire,0,2,4,5,2,2,0,0,0.402,1.6,0.0778,0.2595,0.6628,Côte d'Ivoire
+56,E,Ecuador,Germany,1,1,4,7,1,1,0,0,1.003,1.476,0.2407,0.2944,0.4649,Germany
+57,F,Japan,UEFA Playoff B,1,1,5,4,1,2,0,0,1.329,0.657,0.5142,0.3171,0.1687,Japan
+58,F,Tunisia,Netherlands,0,1,5,4,2,2,0,0,0.376,1.382,0.088,0.2976,0.6144,Netherlands
+59,D,USA,UEFA Playoff C,1,1,5,4,1,2,0,0,0.864,1.066,0.2726,0.3477,0.3797,UEFA Playoff C
+60,D,Paraguay,Australia,1,2,4,3,2,2,0,0,1.348,1.968,0.2495,0.2438,0.5066,Australia
+61,I,Norway,France,1,1,4,4,2,1,0,0,0.537,1.428,0.125,0.2981,0.5769,France
+62,I,Senegal,FIFA Playoff 2,1,1,4,4,2,2,0,0,1.391,0.694,0.5213,0.3078,0.1709,Senegal
+63,H,Cabo Verde,Saudi Arabia,1,1,4,3,2,2,0,0,1.01,1.093,0.3118,0.334,0.3542,Saudi Arabia
+64,H,Uruguay,Spain,0,2,3,6,1,0,0,0,0.388,1.715,0.0674,0.239,0.6936,Spain
+65,G,Egypt,Iran,1,1,2,2,1,2,0,0,1.412,1.157,0.4119,0.2957,0.2923,Egypt
+66,G,New Zealand,Belgium,0,1,4,5,2,2,0,0,0.37,1.479,0.0791,0.2784,0.6424,Belgium
+67,L,Panama,England,0,3,2,5,3,1,0,0,0.453,2.819,0.0313,0.1172,0.8515,England
+68,L,Croatia,Ghana,2,1,5,4,2,3,0,0,2.118,0.86,0.6512,0.2196,0.1292,Croatia
+69,K,Colombia,Portugal,1,1,3,6,2,1,0,0,0.944,0.86,0.3416,0.3628,0.2956,Colombia
+70,K,FIFA Playoff 1,Uzbekistan,1,1,4,5,2,2,0,0,0.756,1.247,0.2087,0.3286,0.4628,Uzbekistan
+71,J,Algeria,Austria,1,1,4,5,2,2,0,0,0.809,1.326,0.2116,0.3164,0.472,Austria
+72,J,Jordan,Argentina,0,2,4,6,2,3,0,0,0.198,1.844,0.0276,0.194,0.7784,Argentina

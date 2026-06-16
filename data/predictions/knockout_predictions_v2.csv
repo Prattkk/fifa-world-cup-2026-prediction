@@ -1,0 +1,33 @@
+match_id,round,multiplier,home_team,away_team,home_team_r,away_team_r,predicted_home_score,predicted_away_score,predicted_corners,predicted_yellow_cards,predicted_red_cards,predicted_corners_home,predicted_corners_away,predicted_yellow_home,predicted_yellow_away,predicted_red_home,predicted_red_away,predicted_winner,penalties,p_home_win,p_away_win,lambda_h,lambda_a
+73,Round of 32,1,South Korea,Canada,South Korea,Canada,1,1,9,4,0,4,5,2,2,0,0,Canada,True,0.336,0.3728,1.299,1.379
+74,Round of 32,1,Brazil,Japan,Brazil,Japan,1,0,9,4,0,5,4,2,2,0,0,Brazil,False,0.4892,0.2216,1.528,0.96
+75,Round of 32,1,Germany,Czech Republic,Germany,Czech Republic,1,0,9,4,0,5,4,2,2,0,0,Germany,False,0.5522,0.1876,1.786,0.966
+76,Round of 32,1,Netherlands,Morocco,Netherlands,Morocco,1,1,9,4,0,5,4,2,2,0,0,Netherlands,True,0.4251,0.2668,1.344,1.018
+77,Round of 32,1,Ecuador,Senegal,Ecuador,Senegal,1,1,9,4,0,5,4,2,2,0,0,Ecuador,True,0.3862,0.3038,1.279,1.109
+78,Round of 32,1,France,Scotland,France,Scotland,1,0,9,4,0,5,4,2,2,0,0,France,False,0.5504,0.1741,1.638,0.83
+79,Round of 32,1,Mexico,Côte d'Ivoire,Mexico,Côte d'Ivoire,1,0,9,4,0,5,4,2,2,0,0,Mexico,False,0.4637,0.2409,1.468,0.999
+80,Round of 32,1,England,Cabo Verde,England,Cabo Verde,1,0,9,4,0,5,4,2,2,0,0,England,False,0.6275,0.1254,1.825,0.707
+81,Round of 32,1,Belgium,Bosnia,Belgium,Bosnia,1,0,9,4,0,5,4,2,2,0,0,Belgium,False,0.4686,0.2352,1.465,0.975
+82,Round of 32,1,Paraguay,Sweden,Paraguay,Sweden,1,1,9,4,0,5,4,2,2,0,0,Paraguay,True,0.4263,0.2684,1.364,1.037
+83,Round of 32,1,Portugal,Croatia,Portugal,Croatia,1,1,9,4,0,5,4,2,2,0,0,Portugal,True,0.4031,0.3097,1.46,1.256
+84,Round of 32,1,Spain,Austria,Spain,Austria,1,0,9,4,0,5,4,2,2,0,0,Spain,False,0.5397,0.1948,1.739,0.97
+85,Round of 32,1,Switzerland,Iran,Switzerland,Iran,1,1,9,4,0,5,4,2,2,0,0,Switzerland,True,0.4134,0.2845,1.37,1.1
+86,Round of 32,1,USA,New Zealand,United States,New Zealand,1,1,9,4,0,5,4,2,2,0,0,USA,True,0.365,0.3295,1.27,1.196
+87,Round of 32,1,Argentina,Uruguay,Argentina,Uruguay,1,0,9,4,0,5,4,2,2,0,0,Argentina,False,0.4645,0.2359,1.437,0.961
+88,Round of 32,1,Colombia,Turkey,Colombia,Turkey,1,1,9,4,0,5,4,2,2,0,0,Colombia,True,0.4978,0.2234,1.619,1.02
+89,Round of 16,2,Canada,Germany,Canada,Germany,1,1,9,4,0,4,5,2,2,0,0,Germany,True,0.2278,0.501,1.078,1.687
+90,Round of 16,2,Brazil,Ecuador,Brazil,Ecuador,1,0,9,4,0,5,4,2,2,0,0,Brazil,False,0.4471,0.2446,1.363,0.949
+91,Round of 16,2,Netherlands,France,Netherlands,France,1,1,9,4,0,4,5,2,2,0,0,France,True,0.3213,0.372,1.17,1.275
+92,Round of 16,2,Mexico,England,Mexico,England,0,1,9,4,0,4,5,2,2,0,0,England,False,0.2676,0.4152,0.977,1.275
+93,Round of 16,2,Portugal,Spain,Portugal,Spain,1,1,9,4,0,4,5,2,2,0,0,Spain,True,0.2767,0.4525,1.262,1.659
+94,Round of 16,2,Belgium,Paraguay,Belgium,Paraguay,1,1,9,4,0,5,4,2,2,0,0,Belgium,True,0.3599,0.3205,1.178,1.099
+95,Round of 16,2,USA,Colombia,United States,Colombia,1,1,9,4,0,4,5,2,2,0,0,Colombia,True,0.2347,0.48,1.028,1.557
+96,Round of 16,2,Switzerland,Argentina,Switzerland,Argentina,0,1,9,4,0,4,5,2,2,0,0,Argentina,False,0.1989,0.5299,0.959,1.687
+97,Quarter-final,4,Germany,Brazil,Germany,Brazil,1,1,9,4,0,4,5,2,2,0,0,Brazil,True,0.2975,0.4085,1.182,1.419
+98,Quarter-final,4,Spain,Belgium,Spain,Belgium,1,1,9,4,0,5,4,2,2,0,0,Spain,True,0.4949,0.2282,1.634,1.049
+99,Quarter-final,4,France,England,France,England,1,1,9,4,0,5,4,2,2,0,0,France,True,0.3562,0.3309,1.21,1.158
+100,Quarter-final,4,Colombia,Argentina,Colombia,Argentina,1,1,9,4,0,4,5,2,2,0,0,Argentina,True,0.2896,0.4144,1.148,1.413
+101,Semi-final,8,Brazil,Spain,Brazil,Spain,1,1,9,4,0,4,5,2,2,0,0,Spain,True,0.3563,0.3507,1.333,1.321
+102,Semi-final,8,France,Argentina,France,Argentina,1,1,9,4,0,4,5,2,2,0,0,Argentina,True,0.3168,0.385,1.208,1.353
+103,Third-place playoff,8,Brazil,France,Brazil,France,1,1,9,4,0,4,5,2,2,0,0,France,True,0.3656,0.3263,1.255,1.174
+104,Final,16,Spain,Argentina,Spain,Argentina,1,1,9,4,0,5,4,2,2,0,0,Spain,True,0.3449,0.3703,1.362,1.418

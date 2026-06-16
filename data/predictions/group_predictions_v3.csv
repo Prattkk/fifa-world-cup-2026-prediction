@@ -1,0 +1,73 @@
+match_id,group,home_team,away_team,date_utc,venue,predicted_home_score,predicted_away_score,predicted_corners,predicted_yellow_cards,predicted_red_cards,predicted_corners_home,predicted_corners_away,predicted_yellow_home,predicted_yellow_away,predicted_red_home,predicted_red_away,winning_team,p_home_win,p_draw,p_away_win,live_odds_used
+1,A,Mexico,South Africa,2026-06-11T19:00:00Z,"Estadio Azteca, Mexico City",2,1,9,4,0,5,4,2,2,0,0,home,0.5938,0.2455,0.1607,True
+2,A,South Korea,Czech Republic,2026-06-12T02:00:00Z,"Estadio Akron, Guadalajara",1,1,9,4,0,5,4,2,2,0,0,draw,0.3738,0.295,0.3311,True
+3,B,Canada,Bosnia,2026-06-12T19:00:00Z,"BMO Field, Toronto",2,1,9,4,0,5,4,2,2,0,0,home,0.4692,0.2787,0.252,True
+4,D,USA,Paraguay,2026-06-13T01:00:00Z,"SoFi Stadium, Los Angeles",1,1,9,4,0,4,5,2,2,0,0,draw,0.417,0.2878,0.2952,True
+5,D,Australia,Turkey,2026-06-13T04:00:00Z,"BC Place, Vancouver",1,2,9,4,0,4,5,2,2,0,0,away,0.2495,0.2788,0.4717,True
+6,B,Qatar,Switzerland,2026-06-13T19:00:00Z,"Levi's Stadium, Santa Clara",1,2,9,4,0,4,5,2,2,0,0,away,0.1392,0.2163,0.6445,True
+7,C,Brazil,Morocco,2026-06-13T22:00:00Z,"MetLife Stadium, East Rutherford",2,1,9,4,0,5,4,2,2,0,0,home,0.5448,0.2691,0.1861,True
+8,C,Haiti,Scotland,2026-06-14T01:00:00Z,"Gillette Stadium, Boston",1,2,9,4,0,4,5,2,2,0,0,away,0.1831,0.2372,0.5797,True
+9,E,Germany,Curaçao,2026-06-14T17:00:00Z,"NRG Stadium, Houston",2,0,9,4,0,5,4,2,2,0,0,home,0.802,0.1316,0.0664,True
+10,F,Netherlands,Japan,2026-06-14T20:00:00Z,"AT&T Stadium, Dallas",2,1,9,4,0,5,4,2,2,0,0,home,0.4673,0.2724,0.2603,True
+11,E,Côte d'Ivoire,Ecuador,2026-06-14T23:00:00Z,"Lincoln Financial Field, Philadelphia",1,1,9,4,0,4,5,2,2,0,0,draw,0.2519,0.3255,0.4227,True
+12,F,Sweden,Tunisia,2026-06-15T02:00:00Z,"Estadio BBVA, Monterrey",1,1,9,4,0,5,4,2,2,0,0,draw,0.4573,0.2844,0.2582,True
+13,H,Spain,Cabo Verde,2026-06-15T16:00:00Z,"Mercedes-Benz Stadium, Atlanta",3,0,9,4,0,5,4,2,2,0,0,home,0.7929,0.1432,0.064,True
+14,G,Belgium,Egypt,2026-06-15T19:00:00Z,"Lumen Field, Seattle",2,1,9,4,0,5,4,2,2,0,0,home,0.5244,0.2671,0.2085,True
+15,H,Saudi Arabia,Uruguay,2026-06-15T22:00:00Z,"Hard Rock Stadium, Miami",1,2,9,4,0,4,5,2,2,0,0,away,0.1505,0.2447,0.6049,True
+16,G,Iran,New Zealand,2026-06-16T01:00:00Z,"SoFi Stadium, Los Angeles",1,1,9,4,0,5,4,2,2,0,0,draw,0.4307,0.2842,0.2851,True
+17,J,Austria,Jordan,2026-06-16T04:00:00Z,"Levi's Stadium, Santa Clara",2,1,9,4,0,5,4,2,2,0,0,home,0.6043,0.2278,0.1679,True
+18,I,France,Senegal,2026-06-16T19:00:00Z,"MetLife Stadium, East Rutherford",2,1,9,4,0,5,4,2,2,0,0,home,0.5881,0.2426,0.1693,True
+19,I,DR Congo,Norway,2026-06-16T22:00:00Z,"Gillette Stadium, Boston",1,2,9,4,0,4,5,2,2,0,0,away,0.2386,0.302,0.4594,False
+20,J,Argentina,Algeria,2026-06-17T01:00:00Z,"GEHA Field at Arrowhead Stadium, Kansas City",2,1,9,4,0,5,4,2,2,0,0,home,0.6283,0.239,0.1327,True
+21,K,Portugal,Iraq,2026-06-17T17:00:00Z,"NRG Stadium, Houston",2,1,9,4,0,5,4,2,2,0,0,home,0.4879,0.2829,0.2292,False
+22,L,England,Croatia,2026-06-17T20:00:00Z,"AT&T Stadium, Dallas",2,1,9,4,0,5,4,2,2,0,0,home,0.5024,0.2708,0.2268,True
+23,L,Ghana,Panama,2026-06-17T23:00:00Z,"BMO Field, Toronto",2,1,9,4,0,4,5,2,2,0,0,home,0.4499,0.2635,0.2867,True
+24,K,Uzbekistan,Colombia,2026-06-18T02:00:00Z,"Estadio Azteca, Mexico City",1,2,9,4,0,4,5,2,2,0,0,away,0.134,0.238,0.6279,True
+25,A,Czech Republic,South Africa,2026-06-18T16:00:00Z,"Mercedes-Benz Stadium, Atlanta",1,1,9,4,0,5,4,2,2,0,0,draw,0.4252,0.3009,0.2739,True
+26,B,Switzerland,Bosnia,2026-06-18T19:00:00Z,"SoFi Stadium, Los Angeles",2,1,9,4,0,5,4,2,2,0,0,home,0.5332,0.2574,0.2094,True
+27,B,Canada,Qatar,2026-06-18T22:00:00Z,"BC Place, Vancouver",2,1,9,4,0,5,4,2,2,0,0,home,0.5712,0.2459,0.1829,True
+28,A,Mexico,South Korea,2026-06-19T01:00:00Z,"Estadio Akron, Guadalajara",1,1,9,4,0,5,4,2,2,0,0,draw,0.4898,0.2863,0.2239,True
+29,D,Turkey,Paraguay,2026-06-19T04:00:00Z,"Levi's Stadium, Santa Clara",1,1,9,4,0,5,4,2,2,0,0,draw,0.3778,0.3101,0.3122,True
+30,D,USA,Australia,2026-06-19T19:00:00Z,"Lumen Field, Seattle",2,1,9,4,0,4,5,2,2,0,0,home,0.4859,0.2733,0.2408,True
+31,C,Scotland,Morocco,2026-06-19T22:00:00Z,"Gillette Stadium, Boston",1,1,9,4,0,4,5,2,2,0,0,draw,0.2629,0.2931,0.4439,True
+32,C,Brazil,Haiti,2026-06-20T01:00:00Z,"Lincoln Financial Field, Philadelphia",2,0,9,4,0,5,4,2,2,0,0,home,0.8177,0.128,0.0544,True
+33,F,Tunisia,Japan,2026-06-20T04:00:00Z,"Estadio BBVA, Monterrey",1,1,9,4,0,4,5,2,2,0,0,draw,0.21,0.2874,0.5026,True
+34,F,Netherlands,Sweden,2026-06-20T17:00:00Z,"NRG Stadium, Houston",2,1,9,4,0,5,4,2,2,0,0,home,0.5453,0.2584,0.1962,True
+35,E,Germany,Côte d'Ivoire,2026-06-20T20:00:00Z,"BMO Field, Toronto",2,1,9,4,0,5,4,2,2,0,0,home,0.5845,0.2399,0.1757,True
+36,E,Ecuador,Curaçao,2026-06-21T00:00:00Z,"GEHA Field at Arrowhead Stadium, Kansas City",2,0,9,4,0,5,4,2,2,0,0,home,0.6543,0.216,0.1298,True
+37,H,Spain,Saudi Arabia,2026-06-21T16:00:00Z,"Mercedes-Benz Stadium, Atlanta",3,0,9,4,0,5,4,2,2,0,0,home,0.7823,0.1556,0.062,True
+38,G,Belgium,Iran,2026-06-21T19:00:00Z,"SoFi Stadium, Los Angeles",2,1,9,4,0,5,4,2,2,0,0,home,0.5721,0.245,0.1829,True
+39,H,Uruguay,Cabo Verde,2026-06-21T22:00:00Z,"Hard Rock Stadium, Miami",2,1,9,4,0,5,4,2,2,0,0,home,0.6182,0.2354,0.1463,True
+40,G,New Zealand,Egypt,2026-06-22T01:00:00Z,"BC Place, Vancouver",1,1,9,4,0,4,5,2,2,0,0,draw,0.2689,0.2845,0.4466,True
+41,J,Argentina,Austria,2026-06-22T17:00:00Z,"AT&T Stadium, Dallas",2,1,9,4,0,5,4,2,2,0,0,home,0.5632,0.2591,0.1778,True
+42,I,France,DR Congo,2026-06-22T21:00:00Z,"Lincoln Financial Field, Philadelphia",2,1,9,4,0,5,4,2,2,0,0,home,0.5793,0.2695,0.1512,False
+43,I,Norway,Senegal,2026-06-23T00:00:00Z,"MetLife Stadium, East Rutherford",2,1,9,4,0,5,4,2,2,0,0,home,0.4225,0.2782,0.2993,True
+44,J,Jordan,Algeria,2026-06-23T03:00:00Z,"Levi's Stadium, Santa Clara",1,2,9,4,0,4,5,2,2,0,0,away,0.2261,0.2745,0.4993,True
+45,K,Portugal,Uzbekistan,2026-06-23T17:00:00Z,"NRG Stadium, Houston",2,1,9,4,0,5,4,2,2,0,0,home,0.6724,0.1964,0.1311,True
+46,L,England,Ghana,2026-06-23T20:00:00Z,"Gillette Stadium, Boston",2,1,9,4,0,5,4,2,2,0,0,home,0.6449,0.215,0.1401,True
+47,L,Panama,Croatia,2026-06-23T23:00:00Z,"BMO Field, Toronto",1,2,9,4,0,4,5,2,2,0,0,away,0.1797,0.2451,0.5751,True
+48,K,Colombia,Iraq,2026-06-24T02:00:00Z,"Estadio Akron, Guadalajara",2,1,9,4,0,5,4,2,2,0,0,home,0.5185,0.2833,0.1982,False
+49,B,Switzerland,Canada,2026-06-24T19:00:00Z,"BC Place, Vancouver",2,1,9,4,0,5,4,2,2,0,0,home,0.4458,0.2785,0.2756,True
+50,B,Bosnia,Qatar,2026-06-24T19:00:00Z,"Lumen Field, Seattle",2,1,9,4,0,5,4,2,2,0,0,home,0.5143,0.2652,0.2205,True
+51,C,Scotland,Brazil,2026-06-24T22:00:00Z,"Hard Rock Stadium, Miami",1,2,9,4,0,4,5,2,2,0,0,away,0.1376,0.223,0.6394,True
+52,C,Morocco,Haiti,2026-06-24T22:00:00Z,"Mercedes-Benz Stadium, Atlanta",2,1,9,4,0,5,4,2,2,0,0,home,0.658,0.2051,0.1369,True
+53,A,Czech Republic,Mexico,2026-06-25T01:00:00Z,"Estadio Azteca, Mexico City",1,1,9,4,0,4,5,2,2,0,0,draw,0.2497,0.285,0.4653,True
+54,A,South Africa,South Korea,2026-06-25T01:00:00Z,"Estadio BBVA, Monterrey",1,2,9,4,0,4,5,2,2,0,0,away,0.3124,0.2765,0.4112,True
+55,E,Curaçao,Côte d'Ivoire,2026-06-25T20:00:00Z,"Lincoln Financial Field, Philadelphia",1,2,9,4,0,4,5,2,2,0,0,away,0.1439,0.2175,0.6386,True
+56,E,Ecuador,Germany,2026-06-25T20:00:00Z,"MetLife Stadium, East Rutherford",1,2,9,4,0,5,4,2,2,0,0,away,0.2188,0.2584,0.5228,True
+57,F,Japan,Sweden,2026-06-25T23:00:00Z,"AT&T Stadium, Dallas",1,1,9,4,0,5,4,2,2,0,0,draw,0.4485,0.2801,0.2714,True
+58,F,Tunisia,Netherlands,2026-06-25T23:00:00Z,"GEHA Field at Arrowhead Stadium, Kansas City",1,2,9,4,0,4,5,2,2,0,0,away,0.1524,0.2448,0.6027,True
+59,D,USA,Turkey,2026-06-26T02:00:00Z,"SoFi Stadium, Los Angeles",2,1,9,4,0,4,5,2,2,0,0,home,0.3588,0.297,0.3441,False
+60,D,Paraguay,Australia,2026-06-26T02:00:00Z,"Levi's Stadium, Santa Clara",1,1,9,4,0,5,4,2,2,0,0,draw,0.4215,0.2871,0.2913,True
+61,I,Norway,France,2026-06-26T19:00:00Z,"Gillette Stadium, Boston",1,2,9,4,0,4,5,2,2,0,0,away,0.2018,0.2638,0.5345,True
+62,I,Senegal,DR Congo,2026-06-26T19:00:00Z,"BMO Field, Toronto",2,1,9,4,0,5,4,2,2,0,0,home,0.4672,0.2952,0.2376,False
+63,H,Cabo Verde,Saudi Arabia,2026-06-27T00:00:00Z,"NRG Stadium, Houston",1,2,9,4,0,4,5,2,2,0,0,away,0.2891,0.2799,0.431,True
+64,H,Uruguay,Spain,2026-06-27T00:00:00Z,"Estadio Akron, Guadalajara",1,2,9,4,0,4,5,2,2,0,0,away,0.2067,0.2629,0.5304,True
+65,G,Egypt,Iran,2026-06-27T03:00:00Z,"Lumen Field, Seattle",1,1,9,4,0,4,5,2,2,0,0,draw,0.383,0.3008,0.3161,True
+66,G,New Zealand,Belgium,2026-06-27T03:00:00Z,"BC Place, Vancouver",1,2,9,4,0,4,5,2,2,0,0,away,0.1648,0.2151,0.6201,True
+67,L,Panama,England,2026-06-27T21:00:00Z,"MetLife Stadium, East Rutherford",0,2,9,4,0,4,5,2,2,0,0,away,0.0921,0.1533,0.7546,True
+68,L,Croatia,Ghana,2026-06-27T21:00:00Z,"Lincoln Financial Field, Philadelphia",2,1,9,4,0,5,4,2,2,0,0,home,0.5111,0.2652,0.2237,True
+69,K,Colombia,Portugal,2026-06-27T23:30:00Z,"Hard Rock Stadium, Miami",1,1,9,4,0,4,5,2,2,0,0,draw,0.3302,0.2876,0.3822,True
+70,K,Iraq,Uzbekistan,2026-06-27T23:30:00Z,"Mercedes-Benz Stadium, Atlanta",2,1,9,4,0,4,5,2,2,0,0,home,0.3858,0.311,0.3031,False
+71,J,Algeria,Austria,2026-06-28T02:00:00Z,"GEHA Field at Arrowhead Stadium, Kansas City",1,1,9,4,0,4,5,2,2,0,0,draw,0.3175,0.297,0.3855,True
+72,J,Jordan,Argentina,2026-06-28T02:00:00Z,"AT&T Stadium, Dallas",0,2,9,4,0,4,5,2,2,0,0,away,0.0789,0.151,0.7701,True

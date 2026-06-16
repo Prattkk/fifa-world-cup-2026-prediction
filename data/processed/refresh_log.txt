@@ -1,0 +1,557 @@
+===== Mon May 25 13:01:34 CDT 2026 =====
+[2026-05-25 13:01] Fetching odds from the-odds-api.com...
+  API calls used: 67  |  remaining: 433
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (24 significant shifts):
+============================================================
+  Canada vs Bosnia
+    H=52.9% D=26.8% A=20.3%  →  H=50.8% D=27.6% A=21.6%  [Home ↓ 2.1%]
+  Ghana vs Panama
+    H=49.7% D=25.5% A=24.8%  →  H=47.8% D=26.2% A=26.1%  [Home ↓ 1.9%]
+  United States vs Australia
+    H=55.0% D=25.9% A=19.1%  →  H=28.5% D=41.6% A=29.8%  [Home ↓ 26.5%]
+  Spain vs Saudi Arabia
+    H=85.6% D=11.7% A=2.8%  →  H=87.0% D=9.8% A=3.2%  [Home ↑ 1.4%]
+  Bosnia vs Qatar
+    H=54.4% D=25.0% A=20.6%  →  H=56.8% D=25.6% A=17.7%  [Away ↓ 2.9%]
+  Switzerland vs Canada
+    H=48.9% D=26.6% A=24.5%  →  H=46.2% D=28.9% A=25.0%  [Home ↓ 2.8%]
+  Scotland vs Brazil
+    H=12.6% D=19.7% A=67.6%  →  H=11.8% D=18.9% A=69.3%  [Away ↑ 1.7%]
+  Morocco vs Haiti
+    H=73.8% D=15.4% A=10.8%  →  H=70.8% D=18.4% A=10.8%  [Home ↓ 3.0%]
+  Czech Republic vs Mexico
+    H=26.7% D=28.1% A=45.2%  →  H=23.5% D=27.9% A=48.5%  [Away ↑ 3.4%]
+  South Africa vs South Korea
+    H=32.3% D=27.4% A=40.3%  →  H=27.6% D=28.4% A=43.9%  [Home ↓ 4.7%]
+  Curaçao vs Côte d'Ivoire
+    H=7.4% D=16.9% A=75.6%  →  H=8.6% D=18.0% A=73.4%  [Away ↓ 2.2%]
+  Ecuador vs Germany
+    H=17.0% D=22.8% A=60.1%  →  H=18.5% D=24.5% A=57.1%  [Away ↓ 3.1%]
+  Japan vs Sweden
+    H=43.0% D=28.0% A=28.9%  →  H=48.6% D=27.1% A=24.3%  [Home ↑ 5.5%]
+  Tunisia vs Netherlands
+    H=14.4% D=22.9% A=62.7%  →  H=16.6% D=23.4% A=60.0%  [Away ↓ 2.7%]
+  Paraguay vs Australia
+    H=44.0% D=27.2% A=28.9%  →  H=43.9% D=29.8% A=26.4%  [Away ↓ 2.5%]
+  Turkey vs United States
+    H=33.0% D=28.0% A=39.1%  →  H=35.2% D=28.0% A=36.8%  [Away ↓ 2.2%]
+  Norway vs France
+    H=18.0% D=24.4% A=57.6%  →  H=19.6% D=26.3% A=54.1%  [Away ↓ 3.6%]
+  Cabo Verde vs Saudi Arabia
+    H=25.0% D=26.4% A=48.6%  →  H=29.6% D=28.7% A=41.7%  [Away ↓ 6.9%]
+  New Zealand vs Belgium
+    H=6.5% D=15.5% A=78.0%  →  H=8.2% D=16.2% A=75.6%  [Away ↓ 2.4%]
+  Croatia vs Ghana
+    H=52.8% D=25.7% A=21.5%  →  H=55.7% D=25.5% A=18.8%  [Home ↑ 2.9%]
+  Panama vs England
+    H=5.4% D=9.2% A=85.4%  →  H=6.6% D=15.3% A=78.1%  [Away ↓ 7.3%]
+  DR Congo vs Uzbekistan
+    H=46.3% D=28.0% A=25.7%  →  H=38.4% D=28.8% A=32.9%  [Home ↓ 7.9%]
+  Algeria vs Austria
+    H=31.6% D=28.7% A=39.6%  →  H=27.1% D=28.9% A=44.0%  [Home ↓ 4.5%]
+  Jordan vs Argentina
+    H=4.6% D=9.2% A=86.2%  →  H=5.7% D=13.7% A=80.5%  [Away ↓ 5.6%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Wed May 27 13:00:00 CDT 2026 =====
+[2026-05-27 13:00] Fetching odds from the-odds-api.com...
+  API calls used: 68  |  remaining: 432
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (10 significant shifts):
+============================================================
+  Sweden vs Tunisia
+    H=50.2% D=27.2% A=22.5%  →  H=48.5% D=27.9% A=23.6%  [Home ↓ 1.7%]
+  Canada vs Qatar
+    H=62.3% D=22.4% A=15.2%  →  H=63.9% D=21.8% A=14.3%  [Home ↑ 1.5%]
+  Bosnia vs Qatar
+    H=56.8% D=25.6% A=17.7%  →  H=53.9% D=26.5% A=19.5%  [Home ↓ 2.8%]
+  Czech Republic vs Mexico
+    H=23.5% D=27.9% A=48.5%  →  H=25.5% D=27.6% A=46.8%  [Home ↑ 2.0%]
+  Curaçao vs Côte d'Ivoire
+    H=8.6% D=18.0% A=73.4%  →  H=12.0% D=18.6% A=69.4%  [Away ↓ 4.0%]
+  Ecuador vs Germany
+    H=18.5% D=24.5% A=57.1%  →  H=20.1% D=24.4% A=55.5%  [Home ↑ 1.6%]
+  Japan vs Sweden
+    H=48.6% D=27.1% A=24.3%  →  H=44.8% D=27.6% A=27.6%  [Home ↓ 3.8%]
+  Paraguay vs Australia
+    H=43.9% D=29.8% A=26.4%  →  H=43.5% D=28.5% A=28.0%  [Away ↑ 1.7%]
+  Cabo Verde vs Saudi Arabia
+    H=29.6% D=28.7% A=41.7%  →  H=34.9% D=28.9% A=36.2%  [Away ↓ 5.5%]
+  New Zealand vs Belgium
+    H=8.2% D=16.2% A=75.6%  →  H=9.4% D=16.7% A=73.9%  [Away ↓ 1.7%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Thu May 28 13:03:12 CDT 2026 =====
+[2026-05-28 13:03] Fetching odds from the-odds-api.com...
+  API calls used: 69  |  remaining: 431
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (2 significant shifts):
+============================================================
+  Canada vs Qatar
+    H=63.9% D=21.8% A=14.3%  →  H=66.8% D=20.4% A=12.8%  [Home ↑ 3.0%]
+  Norway vs Senegal
+    H=47.0% D=26.9% A=26.1%  →  H=45.0% D=27.4% A=27.6%  [Home ↓ 2.1%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Fri May 29 13:00:00 CDT 2026 =====
+[2026-05-29 13:00] Fetching odds from the-odds-api.com...
+  API calls used: 70  |  remaining: 430
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (6 significant shifts):
+============================================================
+  Canada vs Qatar
+    H=66.8% D=20.4% A=12.8%  →  H=69.4% D=19.4% A=11.2%  [Home ↑ 2.5%]
+  United States vs Australia
+    H=28.5% D=40.7% A=30.8%  →  H=55.6% D=25.1% A=19.3%  [Home ↑ 27.1%]
+  Ecuador vs Curaçao
+    H=73.2% D=16.9% A=9.9%  →  H=67.8% D=19.4% A=12.8%  [Home ↓ 5.4%]
+  Portugal vs Uzbekistan
+    H=75.4% D=15.2% A=9.4%  →  H=71.6% D=16.9% A=11.5%  [Home ↓ 3.8%]
+  Bosnia vs Qatar
+    H=53.9% D=26.5% A=19.5%  →  H=56.0% D=25.8% A=18.2%  [Home ↑ 2.0%]
+  Curaçao vs Côte d'Ivoire
+    H=12.0% D=18.6% A=69.4%  →  H=13.5% D=20.1% A=66.4%  [Away ↓ 2.9%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Sun May 31 13:01:01 CDT 2026 =====
+[2026-05-31 13:01] Fetching odds from the-odds-api.com...
+  API calls used: 80  |  remaining: 420
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (7 significant shifts):
+============================================================
+  Qatar vs Switzerland
+    H=8.7% D=17.4% A=73.8%  →  H=8.0% D=16.5% A=75.5%  [Away ↑ 1.7%]
+  Ecuador vs Curaçao
+    H=67.8% D=19.4% A=12.8%  →  H=72.1% D=16.0% A=11.9%  [Home ↑ 4.3%]
+  Portugal vs Uzbekistan
+    H=71.6% D=16.9% A=11.5%  →  H=73.6% D=15.9% A=10.5%  [Home ↑ 2.0%]
+  Bosnia vs Qatar
+    H=56.0% D=25.8% A=18.2%  →  H=58.0% D=24.8% A=17.2%  [Home ↑ 2.1%]
+  South Africa vs South Korea
+    H=28.1% D=28.1% A=43.9%  →  H=26.3% D=28.0% A=45.7%  [Away ↑ 1.8%]
+  Senegal vs Iraq
+    H=62.9% D=22.3% A=14.8%  →  H=64.7% D=21.8% A=13.5%  [Home ↑ 1.8%]
+  Egypt vs Iran
+    H=40.2% D=31.1% A=28.7%  →  H=41.1% D=31.8% A=27.1%  [Away ↓ 1.7%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Mon Jun  1 13:00:00 CDT 2026 =====
+[2026-06-01 13:00] Fetching odds from the-odds-api.com...
+  API calls used: 1  |  remaining: 499
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (5 significant shifts):
+============================================================
+  Qatar vs Switzerland
+    H=8.0% D=16.5% A=75.5%  →  H=6.8% D=15.6% A=77.5%  [Away ↑ 2.1%]
+  Colombia vs DR Congo
+    H=61.5% D=23.8% A=14.7%  →  H=65.3% D=22.0% A=12.6%  [Home ↑ 3.8%]
+  Morocco vs Haiti
+    H=70.8% D=18.4% A=10.8%  →  H=74.3% D=16.9% A=8.8%  [Home ↑ 3.5%]
+  Cabo Verde vs Saudi Arabia
+    H=34.6% D=28.7% A=36.7%  →  H=37.6% D=28.8% A=33.5%  [Away ↓ 3.2%]
+  Algeria vs Austria
+    H=27.9% D=28.4% A=43.6%  →  H=29.0% D=29.0% A=42.0%  [Away ↓ 1.6%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Tue Jun  2 13:00:32 CDT 2026 =====
+[2026-06-02 13:00] Fetching odds from the-odds-api.com...
+  API calls used: 2  |  remaining: 498
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (5 significant shifts):
+============================================================
+  Austria vs Jordan
+    H=72.0% D=17.9% A=10.2%  →  H=74.1% D=16.8% A=9.2%  [Home ↑ 2.1%]
+  Morocco vs Haiti
+    H=74.3% D=16.9% A=8.8%  →  H=76.5% D=15.8% A=7.6%  [Home ↑ 2.2%]
+  Czech Republic vs Mexico
+    H=25.5% D=27.6% A=46.8%  →  H=22.7% D=26.7% A=50.6%  [Away ↑ 3.8%]
+  Curaçao vs Côte d'Ivoire
+    H=14.0% D=20.0% A=66.0%  →  H=13.0% D=19.1% A=67.9%  [Away ↑ 1.9%]
+  Panama vs England
+    H=8.4% D=17.5% A=74.1%  →  H=7.7% D=16.3% A=76.0%  [Away ↑ 1.9%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Fri Jun  5 13:00:00 CDT 2026 =====
+[2026-06-05 13:00] Fetching odds from the-odds-api.com...
+  API calls used: 3  |  remaining: 497
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (16 significant shifts):
+============================================================
+  Haiti vs Scotland
+    H=12.9% D=20.6% A=66.4%  →  H=14.1% D=21.3% A=64.6%  [Away ↓ 1.9%]
+  Australia vs Turkey
+    H=20.5% D=27.0% A=52.5%  →  H=19.9% D=25.8% A=54.3%  [Away ↑ 1.8%]
+  Czech Republic vs South Africa
+    H=45.4% D=30.8% A=23.8%  →  H=47.8% D=28.9% A=23.3%  [Home ↑ 2.4%]
+  United States vs Australia
+    H=54.5% D=24.7% A=20.8%  →  H=53.5% D=24.1% A=22.4%  [Away ↑ 1.6%]
+  Netherlands vs Sweden
+    H=55.0% D=25.0% A=20.0%  →  H=57.2% D=24.7% A=18.1%  [Home ↑ 2.3%]
+  Ecuador vs Curaçao
+    H=72.4% D=16.0% A=11.6%  →  H=76.8% D=14.3% A=8.9%  [Home ↑ 4.4%]
+  Tunisia vs Japan
+    H=20.1% D=28.4% A=51.5%  →  H=19.4% D=26.4% A=54.2%  [Away ↑ 2.7%]
+  Jordan vs Algeria
+    H=17.5% D=24.7% A=57.8%  →  H=16.2% D=23.6% A=60.2%  [Away ↑ 2.4%]
+  Bosnia vs Qatar
+    H=59.1% D=24.4% A=16.6%  →  H=60.9% D=23.4% A=15.7%  [Home ↑ 1.8%]
+  Scotland vs Brazil
+    H=11.8% D=18.9% A=69.3%  →  H=14.6% D=20.1% A=65.3%  [Away ↓ 4.1%]
+  Morocco vs Haiti
+    H=76.5% D=15.8% A=7.6%  →  H=67.4% D=19.6% A=13.0%  [Home ↓ 9.1%]
+  Curaçao vs Côte d'Ivoire
+    H=13.0% D=19.1% A=67.9%  →  H=9.9% D=16.9% A=73.2%  [Away ↑ 5.3%]
+  Uruguay vs Spain
+    H=17.3% D=24.2% A=58.5%  →  H=19.6% D=24.0% A=56.4%  [Home ↑ 2.2%]
+  Panama vs England
+    H=7.7% D=16.3% A=76.0%  →  H=13.0% D=17.9% A=69.1%  [Away ↓ 6.9%]
+  DR Congo vs Uzbekistan
+    H=37.9% D=28.6% A=33.5%  →  H=40.6% D=28.2% A=31.2%  [Home ↑ 2.7%]
+  Jordan vs Argentina
+    H=5.7% D=13.7% A=80.5%  →  H=9.9% D=16.2% A=73.9%  [Away ↓ 6.7%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Sat Jun  6 13:00:16 CDT 2026 =====
+[2026-06-06 13:00] Fetching odds from the-odds-api.com...
+  API calls used: 4  |  remaining: 496
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (5 significant shifts):
+============================================================
+  Morocco vs Haiti
+    H=67.4% D=19.6% A=13.0%  →  H=70.8% D=18.4% A=10.8%  [Home ↑ 3.3%]
+  Uruguay vs Spain
+    H=19.6% D=24.0% A=56.4%  →  H=17.3% D=24.2% A=58.5%  [Home ↓ 2.2%]
+  Croatia vs Ghana
+    H=55.3% D=25.1% A=19.6%  →  H=57.5% D=24.9% A=17.7%  [Home ↑ 2.1%]
+  Panama vs England
+    H=13.0% D=17.9% A=69.1%  →  H=10.8% D=16.7% A=72.5%  [Away ↑ 3.4%]
+  Jordan vs Argentina
+    H=9.9% D=16.2% A=73.9%  →  H=6.6% D=14.8% A=78.6%  [Away ↑ 4.7%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Sun Jun  7 13:00:00 CDT 2026 =====
+[2026-06-07 13:00] Fetching odds from the-odds-api.com...
+  API calls used: 5  |  remaining: 495
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (1 significant shifts):
+============================================================
+  Germany vs Côte d'Ivoire
+    H=62.8% D=22.3% A=14.8%  →  H=60.5% D=23.2% A=16.4%  [Home ↓ 2.4%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Tue Jun  9 13:00:00 CDT 2026 =====
+[2026-06-09 13:00] Fetching odds from the-odds-api.com...
+  API calls used: 6  |  remaining: 494
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (8 significant shifts):
+============================================================
+  Qatar vs Switzerland
+    H=6.9% D=15.0% A=78.1%  →  H=6.1% D=13.9% A=80.1%  [Away ↑ 2.0%]
+  Brazil vs Morocco
+    H=59.1% D=25.0% A=15.9%  →  H=57.4% D=25.8% A=16.9%  [Home ↓ 1.8%]
+  Haiti vs Scotland
+    H=14.5% D=21.8% A=63.8%  →  H=15.9% D=22.0% A=62.1%  [Away ↓ 1.7%]
+  Australia vs Turkey
+    H=20.4% D=25.8% A=53.8%  →  H=19.4% D=25.2% A=55.4%  [Away ↑ 1.6%]
+  Saudi Arabia vs Uruguay
+    H=12.9% D=22.4% A=64.7%  →  H=11.4% D=21.3% A=67.3%  [Away ↑ 2.6%]
+  Jordan vs Algeria
+    H=15.8% D=24.1% A=60.0%  →  H=14.9% D=22.8% A=62.2%  [Away ↑ 2.2%]
+  Panama vs Croatia
+    H=14.9% D=22.4% A=62.7%  →  H=16.3% D=23.3% A=60.3%  [Away ↓ 2.3%]
+  Ecuador vs Germany
+    H=20.1% D=24.4% A=55.5%  →  H=21.0% D=25.1% A=53.9%  [Away ↓ 1.6%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Thu Jun 11 01:00:00 CDT 2026 =====
+[2026-06-11 01:00] Fetching odds from the-odds-api.com...
+  API calls used: 7  |  remaining: 493
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (5 significant shifts):
+============================================================
+  Qatar vs Switzerland
+    H=6.1% D=13.9% A=80.1%  →  H=5.2% D=13.1% A=81.8%  [Away ↑ 1.7%]
+  Iran vs New Zealand
+    H=50.8% D=27.7% A=21.5%  →  H=52.7% D=27.0% A=20.3%  [Home ↑ 1.8%]
+  Austria vs Jordan
+    H=72.6% D=17.7% A=9.7%  →  H=74.5% D=16.7% A=8.8%  [Home ↑ 1.9%]
+  Bosnia vs Qatar
+    H=61.9% D=23.2% A=15.0%  →  H=59.6% D=24.1% A=16.2%  [Home ↓ 2.2%]
+  Scotland vs Brazil
+    H=14.6% D=20.1% A=65.3%  →  H=12.7% D=21.8% A=65.5%  [Home ↓ 1.9%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Thu Jun 11 13:00:40 CDT 2026 =====
+[2026-06-11 13:00] Fetching odds from the-odds-api.com...
+  API calls used: 8  |  remaining: 492
+  72 matches fetched
+
+============================================================
+ODDS MOVEMENTS (5 significant shifts):
+============================================================
+  South Korea vs Czech Republic
+    H=35.1% D=30.9% A=34.0%  →  H=36.2% D=31.7% A=32.1%  [Away ↓ 1.9%]
+  Qatar vs Switzerland
+    H=5.2% D=13.1% A=81.8%  →  H=5.8% D=14.0% A=80.2%  [Away ↓ 1.5%]
+  Ghana vs Panama
+    H=46.3% D=27.2% A=26.5%  →  H=44.4% D=27.6% A=28.1%  [Home ↓ 1.9%]
+  Germany vs Côte d'Ivoire
+    H=60.5% D=23.2% A=16.4%  →  H=62.3% D=22.4% A=15.2%  [Home ↑ 1.8%]
+  Spain vs Saudi Arabia
+    H=87.3% D=9.3% A=3.4%  →  H=89.2% D=8.0% A=2.9%  [Home ↑ 1.9%]
+
+Saved 72 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Sat Jun 13 01:09:01 CDT 2026 =====
+[2026-06-13 01:09] Fetching odds from the-odds-api.com...
+  API calls used: 9  |  remaining: 491
+  68 matches fetched
+
+============================================================
+ODDS MOVEMENTS (16 significant shifts):
+============================================================
+  Mexico vs South Africa (REMOVED — played?)
+    H=67.7% D=21.1% A=11.2%  →  —  [Removed from API]
+  South Korea vs Czech Republic (REMOVED — played?)
+    H=36.2% D=31.7% A=32.1%  →  —  [Removed from API]
+  Canada vs Bosnia (REMOVED — played?)
+    H=53.1% D=27.4% A=19.4%  →  —  [Removed from API]
+  United States vs Paraguay (REMOVED — played?)
+    H=49.1% D=27.7% A=23.2%  →  —  [Removed from API]
+  Netherlands vs Japan
+    H=47.3% D=26.7% A=26.0%  →  H=49.4% D=26.4% A=24.2%  [Home ↑ 2.1%]
+  Austria vs Jordan
+    H=73.9% D=16.8% A=9.3%  →  H=75.8% D=15.7% A=8.5%  [Home ↑ 1.9%]
+  Czech Republic vs South Africa
+    H=48.1% D=28.7% A=23.1%  →  H=55.4% D=24.8% A=19.9%  [Home ↑ 7.3%]
+  Mexico vs South Korea
+    H=52.6% D=27.2% A=20.2%  →  H=48.4% D=27.9% A=23.7%  [Home ↓ 4.2%]
+  United States vs Australia
+    H=54.8% D=23.9% A=21.3%  →  H=61.8% D=22.3% A=15.8%  [Home ↑ 7.1%]
+  Turkey vs Paraguay
+    H=42.9% D=29.6% A=27.5%  →  H=46.8% D=28.9% A=24.2%  [Home ↑ 4.0%]
+  Argentina vs Austria
+    H=56.7% D=25.4% A=18.0%  →  H=58.4% D=24.3% A=17.3%  [Home ↑ 1.8%]
+  Switzerland vs Canada
+    H=44.0% D=28.9% A=27.2%  →  H=46.6% D=27.8% A=25.5%  [Home ↑ 2.7%]
+  Morocco vs Haiti
+    H=71.9% D=18.4% A=9.7%  →  H=69.5% D=18.7% A=11.8%  [Home ↓ 2.4%]
+  South Africa vs South Korea
+    H=24.7% D=27.6% A=47.7%  →  H=18.7% D=24.4% A=56.9%  [Away ↑ 9.1%]
+  Senegal vs Iraq
+    H=63.5% D=22.5% A=14.0%  →  H=65.2% D=21.9% A=12.9%  [Home ↑ 1.7%]
+  Cabo Verde vs Saudi Arabia
+    H=36.9% D=28.9% A=34.2%  →  H=40.8% D=27.0% A=32.2%  [Home ↑ 3.9%]
+
+Saved 68 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
+===== Sat Jun 13 13:00:01 CDT 2026 =====
+[2026-06-13 13:00] Fetching odds from the-odds-api.com...
+  API calls used: 10  |  remaining: 490
+  68 matches fetched
+
+============================================================
+ODDS MOVEMENTS (6 significant shifts):
+============================================================
+  Netherlands vs Japan
+    H=49.4% D=26.4% A=24.2%  →  H=47.9% D=26.6% A=25.6%  [Home ↓ 1.6%]
+  Austria vs Jordan
+    H=75.8% D=15.7% A=8.5%  →  H=74.0% D=16.3% A=9.8%  [Home ↓ 1.9%]
+  Spain vs Saudi Arabia
+    H=89.5% D=7.7% A=2.9%  →  H=87.1% D=9.7% A=3.2%  [Home ↓ 2.4%]
+  Uruguay vs Cabo Verde
+    H=64.7% D=22.0% A=13.2%  →  H=67.0% D=21.3% A=11.7%  [Home ↑ 2.2%]
+  Switzerland vs Canada
+    H=46.6% D=27.8% A=25.5%  →  H=45.0% D=27.9% A=27.1%  [Home ↓ 1.7%]
+  Cabo Verde vs Saudi Arabia
+    H=40.8% D=27.0% A=32.2%  →  H=38.4% D=25.6% A=36.1%  [Away ↑ 3.9%]
+
+Saved 68 matches → data/processed/live_match_odds.csv
+
+BIGGEST MOVES (update model if >5% shift on key match):
+Traceback (most recent call last):
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 248, in <module>
+    main()
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 198, in main
+    sorted_changes = sorted(significant,
+  File "/Users/prattkk/fifa2026/scripts/12_refresh_odds.py", line 199, in <lambda>
+    key=lambda c: max(
+TypeError: 'float' object is not iterable
+
